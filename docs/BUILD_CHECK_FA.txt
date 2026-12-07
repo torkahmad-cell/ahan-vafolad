@@ -1,0 +1,16 @@
+بررسی ساخت نسخه ۰٫۹٫۶
+
+موفق:
+- node --check backend/src/index.js
+- node --check web/app.js
+- npm test: ۱۴ آزمون موفق
+- migration فعال روی SQLite آزمایشی متناظر: موفق
+- parse ساختاری HTML وب و درگاه: موفق
+
+اجرا نشده:
+- flutter pub get / flutter test / flutter analyze
+- ساخت APK
+- migration راه دور D1
+- انتشار Workerها
+
+علت موارد اجرا نشده: Flutter SDK در محیط حاضر نیست و برای D1/Worker نیز ابتدا باید نسخه پشتیبان، migration history و زمان استقرار کنترل شود. این فایل APK یا انتشار موفق را ادعا نمی‌کند.

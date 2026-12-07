@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#172b4d"><meta name="description" content="زیست‌بوم مستقل بازار آهن؛ بازار فولاد، شیروانی، محصولات کشاورزی، صنایع دستی، حمایت تولیدکنندگان و پرداخت امن">
+<title>بازار آهن | زیست‌بوم مستقل شش‌حوزه‌ای</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">رفتن به محتوای اصلی</a>
+<header class="top"><div class="wrap nav"><a class="brand" href="#top" aria-label="بازار آهن، صفحه اصلی">بازار <b>آهن</b></a><nav class="navlinks" aria-label="ناوبری اصلی"><a href="#modules">شش حوزه</a><a href="#listings">آگهی‌ها</a><a href="#register">ثبت‌نام</a><a href="#publish-listing">ثبت آگهی</a></nav><button id="tokenBtn" class="outline" type="button">اتصال حساب</button></div></header>
+<main class="wrap" id="main">
+<section class="section" id="modules"><div class="section-head"><div><p class="eyebrow">زیست‌بوم مستقل بازار آهن</p><h2>شش حوزه، یک بستر مشترک</h2></div></div><div class="module-nav">
+<a href="?module=steel#listings" data-module="steel">بازار آهن</a><a href="?module=roofing#listings" data-module="roofing">شیروانی و سوله</a><a href="?module=agriculture#listings" data-module="agriculture">تولید تا مصرف</a><a href="?module=crafts#listings" data-module="crafts">صنایع دستی و تولیدات محلی</a><a href="?module=producers#listings" data-module="producers">حمایت از تولیدکنندگان</a><a href="?module=payments#secure-payment" data-module="payments">پرداخت امن</a>
+</div></section>
+<section class="hero" id="top"><div><p class="eyebrow" id="moduleEyebrow">بازار تخصصی محصولات و خدمات</p><h1 id="moduleTitle">بازار آهن؛ از خریدوفروش تا خدمات و همکاری</h1><p id="moduleDescription">محصولات فولادی، مصالح شیروانی، تولیدات محلی و فرصت‌های همکاری را در یک بستر جست‌وجو کنید.</p><a class="primary" href="#listings">مشاهده آگهی‌ها</a></div><div class="hero-card"><strong>زیست‌بوم یکپارچه</strong><span>آگهی‌های واقعی از پایگاه داده</span><span>ماژول‌های مستقل و قابل توسعه</span><span>ثبت آگهی پس از احراز هویت</span></div></section>
+<section class="section" id="listings"><div class="section-head"><div><p class="eyebrow">جست‌وجو و کشف</p><h2 id="listingHeading">آگهی‌های منتشرشده</h2></div><span id="apiState" class="muted" role="status">در انتظار اتصال</span></div>
+<div class="search"><label class="visually-hidden" for="q">عبارت جست‌وجو</label><input id="q" type="search" placeholder="نام کالا، محصول یا خدمت"><label class="visually-hidden" for="kind">نوع آگهی</label><select id="kind"><option value="">همه موارد</option></select><label class="visually-hidden" for="categoryFilter">دسته‌بندی آگهی</label><select id="categoryFilter"><option value="">همه دسته‌بندی‌ها</option></select><button id="searchBtn" class="primary" type="button">جست‌وجو</button></div>
+<div id="cards" class="grid" aria-live="polite" aria-busy="false"><div class="empty">در حال دریافت اطلاعات واقعی سامانه…</div></div><div class="more-wrap"><button id="moreBtn" class="outline" type="button" hidden>نمایش آگهی‌های بیشتر</button></div>
+</section>
+<section class="section two" id="register"><div class="panel"><p class="eyebrow">ایجاد حساب</p><h2>درخواست ثبت‌نام</h2><form id="registrationForm"><label for="displayName">نام و نام خانوادگی</label><input id="displayName" name="displayName" required minlength="2" maxlength="100"><label for="phone">شماره همراه با کد کشور</label><input id="phone" name="phone" type="tel" required placeholder="+989121234567" pattern="\+[1-9][0-9]{7,14}"><button class="primary" type="submit">ارسال درخواست ثبت‌نام</button></form><small>درخواست فعلی برای بررسی مدیر ثبت می‌شود و به‌معنای تأیید شماره یا صدور نشست ورود نیست. ورود پیامکی در مرحله احراز هویت تکمیل می‌شود.</small></div>
+<div class="panel"><p class="eyebrow">حساب کاربری</p><h2>اتصال نشست معتبر</h2><p>برای ثبت آگهی، توکن نشست صادرشده توسط ورود رسمی لازم است. توکن فقط در حافظه همین صفحه نگهداری می‌شود.</p><button id="tokenBtn2" class="outline" type="button">تنظیم / تغییر توکن نشست</button><small id="authState">نشستی متصل نشده است.</small></div></section>
+<section class="section panel" id="publish-listing"><p class="eyebrow">ویژه کاربران تأییدشده</p><h2>ثبت آگهی</h2><form id="listingForm" class="formgrid">
+<label for="category">دسته‌بندی</label><select name="categoryId" id="category" required><option value="">انتخاب دسته‌بندی</option></select>
+<label for="listingType" id="listingTypeLabel">نوع آگهی</label><select id="listingType" name="listingType"><option value="sell">عرضه / فروش</option><option value="buy">درخواست خرید</option><option value="service">خدمات</option><option value="job">استخدام</option></select>
+<label for="listingTitle">عنوان آگهی</label><input id="listingTitle" name="title" required minlength="2" maxlength="140">
+<label for="sellerKind">نوع عرضه‌کننده</label><select id="sellerKind" name="sellerKind"><option value="farmer">کشاورز</option><option value="producer">تولیدکننده</option><option value="shop">فروشگاه</option><option value="individual">فروشنده محلی</option><option value="artisan">هنرمند و صنعتگر</option><option value="maker">سازنده</option><option value="cooperative">تعاونی</option></select>
+<label for="productType" id="productTypeLabel">نوع محصول کشاورزی</label><select id="productType" name="productType"><option value="seasonal_produce">محصول فصلی</option><option value="grain_legume">غلات و حبوبات</option><option value="fruit_vegetable">میوه و سبزیجات</option><option value="honey_dairy">عسل و لبنیات</option><option value="local_food">خوراکی محلی</option><option value="grocery">سوپرمارکتی</option></select>
+<label for="material">جنس / مواد اولیه</label><input id="material" name="material" maxlength="120">
+<label for="technique">روش ساخت</label><input id="technique" name="technique" maxlength="120">
+<label for="quantity">مقدار / تعداد</label><input id="quantity" name="quantity" type="number" min="0" step="any">
+<label for="quantityUnit">واحد</label><input id="quantityUnit" name="quantityUnit" maxlength="32" placeholder="کیلوگرم، عدد، متر…">
+<label for="priceAmount">قیمت (ریال)</label><input id="priceAmount" name="priceAmount" type="number" min="0" step="1" inputmode="numeric">
+<label for="priceMode">نحوه اعلام قیمت</label><select id="priceMode" name="priceMode"><option value="fixed">قیمت ثابت</option><option value="negotiable">توافقی</option><option value="contact">استعلام / تماس</option></select>
+<label for="province">استان</label><input id="province" name="province" maxlength="80">
+<label for="city">شهر</label><input id="city" name="city" maxlength="80">
+<label for="listingDescription" class="wide">شرح و مشخصات</label><textarea id="listingDescription" name="description" class="wide" maxlength="8000"></textarea>
+<label for="madeToOrder" id="madeToOrderLabel">امکان سفارش ساخت</label><select id="madeToOrder" name="madeToOrder"><option value="0">آماده عرضه</option><option value="1">سفارش‌پذیر</option></select>
+<button class="primary wide" type="submit">ارسال آگهی برای بررسی</button></form><small id="listingHelp">آگهی پس از ثبت در وضعیت بررسی قرار می‌گیرد و تا انتشار توسط مدیر در فهرست عمومی نمایش داده نمی‌شود. برای ارسال، نشست معتبر لازم است.</small></section>
+<section class="section panel" id="secure-payment"><p class="eyebrow">حوزه ششم · زیرساخت معامله</p><h2>پرداخت امن و پروتکل MIRSSST</h2><p>پایگاه داده مستقل بازار آهن، ساختار معامله، هزینه‌های حمل، ثبت امانت کالا، بازرسی، اختلاف و تسویه مرحله‌ای را دارد. پرداخت واقعی و نگهداری وجه تا اتصال ارائه‌دهنده مجاز، قرارداد و آزمون امنیتی فعال نمی‌شود.</p><p class="muted">هیچ اطلاعات کارت یا وجهی در این صفحه دریافت نمی‌شود. کارمزد و موارد عام‌المنفعه مطابق قواعد مصوب MIRSSST اعمال خواهند شد.</p></section>
+<footer>بازار آهن · زیست‌بوم مستقل شش‌حوزه‌ای · بدون ادغام حساب یا پایگاه داده افق اندیشه</footer>
+</main>
+<dialog id="tokenDialog" aria-labelledby="dialogTitle"><form method="dialog" id="tokenForm"><h3 id="dialogTitle">اتصال حساب کاربری</h3><label for="apiBase">نشانی API اصلی بازار آهن</label><input id="apiBase" type="url" inputmode="url" required><label for="apiToken">توکن نشست معتبر</label><input id="apiToken" type="password" autocomplete="off" placeholder="توکن صادرشده از ورود رسمی"><p class="muted">نشانی API در مرورگر ذخیره می‌شود؛ توکن نشست فقط تا زمان بازبودن همین صفحه در حافظه می‌ماند.</p><div class="actions"><button type="button" id="cancelSettings" class="outline">انصراف</button><button type="button" id="saveToken" class="primary">ذخیره اتصال</button></div></form></dialog>
+<div id="toast" role="status" aria-live="polite" hidden></div><script src="app.js" defer></script></body></html>

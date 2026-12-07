@@ -1,0 +1,13 @@
+name = "bazar-ahan-api"
+main = "src/index.js"
+compatibility_date = "2026-12-04"
+account_id = "4be20cd34f43fad66a485b746af0265c"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "bazar-ahan-production"
+database_id = "09c55c34-a320-483a-a29d-38c1bdf3759a"
+migrations_dir = "migrations"
+
+# Do not add secrets to this file. Configure secrets through Wrangler:
+# npx wrangler secret put <SECRET_NAME>
