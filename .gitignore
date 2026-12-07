@@ -1,0 +1,24 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub-cache/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Android / IDE
+android/.gradle/
+android/local.properties
+.idea/
+.vscode/
+
+# Node / Wrangler
+node_modules/
+.wrangler/
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
